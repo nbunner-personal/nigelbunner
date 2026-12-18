@@ -28,13 +28,17 @@ One of the world's largest cruise review and planning sites. From 2020 to 2026 I
 
 ## Websites I have designed and coded
 
-### [www.africanvision.org.uk](https://www.africanvision.org.uk/ "Visit www.africanvision.org.uk")
+### African Vision Malawi
 
-The website for the charity African Vision Malawi, which I build and maintain as voluntary work. I was responsible for the design, coding and structure of the site, and for rebranding it after the charity changed its name. The content used to be managed in Sanity CMS, but it is now an Eleventy static site with Markdown content and responsive images, hosted on Netlify.
+I designed, built and maintained the original website for the charity African Vision Malawi as voluntary work. I was responsible for the design, coding and structure of the site, and for rebranding it after the charity changed its name. It covered the charity's projects, news and events, and included an online shop with a basket and checkout, site search, a Gift Aid form and a dark mode. The content was first managed in Sanity CMS, and I later moved it to an Eleventy static site with Markdown content and responsive images, hosted on Netlify.
 
-**Tech:** Design, Eleventy, Markdown, responsive images, Netlify
+The charity's work has since become part of gold Youth Development Agency (gold-youth), and my site has been replaced by a single page for supporters, so it is no longer online.
 
-[![The African Vision Malawi homepage](/img/portfolio-screenshots/africanvision-2026.jpg)](https://www.africanvision.org.uk/ "Visit www.africanvision.org.uk")
+**Tech:** Design, Eleventy, Markdown, Sanity CMS, responsive images, Netlify
+
+![The African Vision Malawi homepage I designed](/img/portfolio-screenshots/africanvision-original-home.jpg)
+
+![The African Vision Malawi online shop](/img/portfolio-screenshots/africanvision-original-shop.jpg)
 
 
 
