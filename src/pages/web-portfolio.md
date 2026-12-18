@@ -32,7 +32,7 @@ One of the world's largest cruise review and planning sites. From 2020 to 2026 I
 
 I designed, built and maintained the original website for the charity African Vision Malawi as voluntary work. I was responsible for the design, coding and structure of the site, and for rebranding it after the charity changed its name. It covered the charity's projects, news and events, and included an online shop with a basket and checkout, site search, a Gift Aid form and a dark mode. The content was first managed in Sanity CMS, and I later moved it to an Eleventy static site with Markdown content and responsive images, hosted on Netlify.
 
-The charity's work has since become part of gold Youth Development Agency (gold-youth), and my site has been replaced by a single page for supporters, so it is no longer online.
+The charity's work has since become part of Gold Youth Development Agency (gold-youth), and my site has been replaced by a single page for supporters, so it is no longer online.
 
 **Tech:** Design, Eleventy, Markdown, Sanity CMS, responsive images, Netlify
 
