@@ -64,7 +64,7 @@ My own site, created to showcase my music. It started out on WordPress, [moved t
 
 ### [www.wupadupa.com](https://www.wupadupa.com/ "Visit www.wupadupa.com")
 
-An older site that I converted to GatsbyJS. I liked the slightly retro and simple styling of the original so kept most of it, but made it load faster, made it more accessible and made the layout fully responsive.
+An older site that I converted to GatsbyJS. I liked the slightly retro and simple styling of the original so kept most of it, but made it load faster, be more accessible and have a fully responsive layout.
 
 **Tech:** Design, SASS, GatsbyJS, React, Markdown
 
